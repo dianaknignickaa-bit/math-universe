@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Геометрія | Всесвіт Математики</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" 
+            onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Всесвіт Математики</h1>
+            <nav>
+                <a href="index.html">Головна</a>
+                <a href="geometry.html" class="active">Геометрія</a>
+                <a href="algebra.html">Алгебра</a>
+                <a href="practice.html">Практика (Тест)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>📐 Геометрія: Планіметрія та Форми</h2>
+
+        <section class="content-section">
+            <h3>Трикутники: Теорема Піфагора</h3>
+            <p>Для **прямокутного трикутника** квадрат довжини гіпотенузи ($c$) дорівнює сумі квадратів довжин катетів ($a$ і $b$).</p>
+            <div class="formula-block">
+                $$a^2 + b^2 = c^2$$
+            </div>
+            
+
+[Image of a right-angled triangle with sides labeled a, b, c]
+
+        </section>
+
+        <section class="content-section">
+            <h3>Коло та Круг</h3>
+            <p>Коло — це межа, а круг — це площа, обмежена цією межею. Ключові формули:</p>
+            <ul>
+                <li>**Довжина кола** ($C$) з радіусом $r$: $$C = 2 \pi r$$</li>
+                <li>**Площа круга** ($S$) з радіусом $r$: $$S = \pi r^2$$</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h3>Основи Тригонометрії</h3>
+            <p>Тригонометричні функції пов'язують кути та сторони прямокутного трикутника:</p>
+            <div class="formula-block">
+                $$\sin(\alpha) = \frac{\text{протилежний катет}}{\text{гіпотенуза}}$$
+                $$\cos(\alpha) = \frac{\text{прилеглий катет}}{\text{гіпотенуза}}$$
+            </div>
+        </section>
+        
+        <a href="practice.html" class="button primary">Перевірити знання з Геометрії</a>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Всесвіт Математики</p>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

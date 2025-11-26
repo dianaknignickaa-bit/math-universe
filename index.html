@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Всесвіт Математики 🌌</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" 
+            onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Всесвіт Математики</h1>
+            <nav>
+                <a href="index.html" class="active">Головна</a>
+                <a href="geometry.html">Геометрія</a>
+                <a href="algebra.html">Алгебра</a>
+                <a href="practice.html">Практика (Тест)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Пізнай Красу Чисел та Логіки</h2>
+            <p>Ваш путівник світом точних наук. Від основ арифметики до глибин аналізу.</p>
+            <a href="geometry.html" class="button primary">Розпочати Вивчення</a>
+        </section>
+
+        <section class="math-fact">
+            <h3>✨ Математичний Факт Дня</h3>
+            <p>
+                Число $e$ (число Ейлера) є основою натурального логарифма і часто зустрічається у формулах, що описують процеси безперервного зростання. Його приблизне значення: 
+                $$e \approx 2.71828$$
+            </p>
+        </section>
+
+        <section class="topics">
+            <h3>Наші Основні Розділи</h3>
+            <div class="topic-grid">
+                <a href="geometry.html" class="topic-card">
+                    <h4>Геометрія</h4>
+                    <p>Вивчення простору, форм та їхніх властивостей.</p>
+                </a>
+                <a href="algebra.html" class="topic-card">
+                    <h4>Алгебра</h4>
+                    <p>Робота зі змінними, рівняннями та функціями.</p>
+                </a>
+                <a href="practice.html" class="topic-card">
+                    <h4>Практика</h4>
+                    <p>Закріплення знань через тести та задачі.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Всесвіт Математики</p>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

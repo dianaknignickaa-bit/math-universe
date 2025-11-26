@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика | Всесвіт Математики</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" 
+            onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Всесвіт Математики</h1>
+            <nav>
+                <a href="index.html">Головна</a>
+                <a href="geometry.html">Геометрія</a>
+                <a href="algebra.html">Алгебра</a>
+                <a href="practice.html" class="active">Практика (Тест)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>🧪 Практика: Оберіть Свій Тест</h2>
+
+        <section class="topic-grid">
+            <div id="test-algebra" class="topic-card test-card" onclick="startQuiz('algebra')">
+                <h4>Тест з Алгебри</h4>
+                <p>Перевірте знання рівнянь та функцій.</p>
+                <button class="button primary">Почати</button>
+            </div>
+            <div id="test-geometry" class="topic-card test-card" onclick="startQuiz('geometry')">
+                <h4>Тест з Геометрії</h4>
+                <p>Задачі на Піфагора, площі та кола.</p>
+                <button class="button primary">Почати</button>
+            </div>
+        </section>
+
+        <section id="quiz-area" class="content-section" style="display: none;">
+            <h3>Активний Тест</h3>
+            <div id="question-container">
+                </div>
+            <div id="results-container" style="display: none; text-align: center;">
+                <h4>Ваш результат:</h4>
+                <p id="score-text" style="font-size: 1.5rem;"></p>
+                <button class="button primary" onclick="startQuiz('current')">Спробувати ще раз</button>
+                <button class="button" onclick="document.getElementById('quiz-area').style.display='none'">Повернутися до вибору</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Всесвіт Математики</p>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

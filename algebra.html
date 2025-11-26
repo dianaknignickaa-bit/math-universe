@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алгебра | Всесвіт Математики</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" 
+            onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Всесвіт Математики</h1>
+            <nav>
+                <a href="index.html">Головна</a>
+                <a href="geometry.html">Геометрія</a>
+                <a href="algebra.html" class="active">Алгебра</a>
+                <a href="practice.html">Практика (Тест)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>➗ Алгебра: Основи та Функції</h2>
+
+        <section class="content-section">
+            <h3>Рівняння. Лінійні та Квадратні</h3>
+            <p><strong>Лінійне рівняння</strong> — це рівняння вигляду $ax + b = 0$, де $x$ — змінна, $a$ і $b$ — числа. Його розв'язок: $$x = -\frac{b}{a}$$</p>
+            <p><strong>Квадратне рівняння</strong> має вигляд $ax^2 + bx + c = 0$. Його корені знаходяться через дискримінант $D = b^2 - 4ac$.</p>
+            <p>Формула коренів: $$x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}$$</p>
+        </section>
+
+        <section class="content-section">
+            <h3>Поняття Функції</h3>
+            <p>Функція $f$ — це правило, яке кожному елементу $x$ з однієї множини (області визначення) ставить у відповідність єдиний елемент $y$ з іншої множини (області значень). Це записується як: $$y = f(x)$$</p>
+        </section>
+        
+        <section class="content-section">
+            <h3>Типи Функцій</h3>
+            <p>Розглянемо найпоширеніші функції:</p>
+            <ul>
+                <li>**Лінійна функція:** $y = kx + b$. Графіком є пряма лінія.</li>
+                <li>**Квадратична функція:** $y = ax^2 + bx + c$. Графіком є парабола. 
+
+[Image of a parabola graph]
+</li>
+                <li>**Обернена пропорційність:** $y = \frac{k}{x}$. Графіком є гіпербола.</li>
+            </ul>
+        </section>
+
+        <a href="practice.html" class="button primary">Перевірити знання з Алгебри</a>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Всесвіт Математики</p>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
